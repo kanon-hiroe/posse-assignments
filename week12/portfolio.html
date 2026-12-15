@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>week12 - Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-stone-100">
+    <header class="sticky top-0 z-[99] bg-white border-b border-black">
+      <div class="flex justify-between items-center max-w-6xl mx-auto px-4 py-4 sm:px-8">
+        <h1 class="text-xl font-bold"><a href="#">Portfolio</a></h1>
+        <nav class="hidden sm:block">
+          <ul class="flex gap-6 text-slate-700 text-sm">
+            <li><a href="#about" class="hover:opacity-60 transition">ABOUT</a></li>
+            <li><a href="#skill-list" class="hover:opacity-60 transition">SKILL LIST</a></li>
+            <li><a href="#products" class="hover:opacity-60 transition">PRODUCTS</a></li>
+          </ul>
+        </nav>
+        <div class="w-6 h-2 border-y-2 border-black cursor-pointer sm:hidden"></div>
+      </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4">
+      <section id="about" class="mt-16">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-10">
+          <img src="img/icon.jpg" class="w-52 h-52">
+          <div class="flex-1">
+            <h2 class="mb-4 text-stone-500 font-bold">ABOUT</h2>
+            <p class="mb-4 text-2xl">廣江椛音<span class="ml-3 text-stone-500 text-base">Hiroe Kanon</span></p>
+            <p class="leading-[2]">法政大学経営学部市場経営学科。亀戸生まれ亀戸育ちです。10月からカフェでバイト中です。趣味はアニメを見ることで、ジャンプやマガジン等少年漫画が原作のアニメが好きですが、1番好きな作品は「Re:ゼロから始める異世界生活」です。オススメです！</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skill-list" class="mt-16">
+        <h2 class="mb-6">
+          <span class="block text-stone-500 font-bold">Skill List</span>
+          <span class="block text-2xl">スキルリスト</span>
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-4 bg-white border border-black rounded shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+            <h3 class="mb-px text-xl font-bold">HTML</h3>
+            <p class="text-stone-500">構造をマークアップする</p>
+          </div>
+          <div class="p-4 bg-white border border-black rounded shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+            <h3 class="mb-px text-xl font-bold">CSS</h3>
+            <p class="text-stone-500">クラスで見た目を整える</p>
+          </div>
+          <div class="p-4 bg-white border border-black rounded shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+            <h3 class="mb-px text-xl font-bold">JavaScript</h3>
+            <p class="text-stone-500">動きとデータを扱う</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="splide" class="mt-16">
+        <h2 class="mb-6">
+          <span class="block text-stone-500 font-bold">Products</span>
+          <span class="block text-2xl">作品一覧</span>
+        </h2>
+        <div class="splide">
+          <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide group cursor-pointer overflow-hidden">
+                <img src="img/Week04_pc.png" class="flex w-full h-80 items-center justify-center rounded-lg object-cover group-hover:scale-[1.1] transition duration-500">
+                <div class="absolute inset-0 flex items-center justify-center bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <span class="font-bold text-white">詳細を見る</span>
+                </div>
+              </li>
+              <li class="splide__slide group cursor-pointer overflow-hidden">
+                <img src="img/Week06_pc.png" class="flex w-full h-80 items-center justify-center rounded-lg object-cover group-hover:scale-[1.1] transition duration-500">
+                <div class="absolute inset-0 flex items-center justify-center bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <span class="font-bold text-white">詳細を見る</span>
+                </div>
+              </li>
+              <li class="splide__slide group cursor-pointer overflow-hidden">
+                <img src="img/Week10_pc.png" class="flex w-full h-80 items-center justify-center rounded-lg object-cover group-hover:scale-[1.1] transition duration-500">
+                <div class="absolute inset-0 flex items-center justify-center bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <span class="font-bold text-white">詳細を見る</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="mt-16 bg-stone-500">
+      <p class="py-4 text-white text-sm text-center">&copy; 2026 Portfolio</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+		<script>
+      new Splide('.splide', {
+        type: "loop",
+        autoplay: true,
+        interval: 3000,
+      }).mount();
+		</script>
+  </body>
+</html>
